@@ -1,0 +1,5 @@
+# Dart Files
+
+**Type:** Practice placeholder · Dart
+
+This repository does not contain application source yet. It is a placeholder, not a finished project or a live demo.
